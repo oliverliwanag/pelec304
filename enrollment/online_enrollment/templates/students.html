@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1 class='heading'>Students</h1>
+<div class='record-container'>
+    {% for student in students %}
+        <div class='record-card'>
+            <div class='record-heading'>
+                <h2>{{ student.name }}</h2>
+                <a href="{% url 'edit_student' student.id %}">
+                    <i class="fa-solid fa-pen-to-square" style="color: #0077B6;"></i>  Edit
+                </a>
+            </div>
+            <p>Email: {{ student.email }}</p>
+            <p>LRN: {{ student.lrn }}</p>
+            <p>Student ID: {{ student.student_id }}</p>
+            <p>Gender: {{ student.gender }}</p>
+        </div>
+    {% empty %}
+        <p class="heading">No students found.</p>
+    {% endfor %}
+    <div class='other-options'>
+        <a href="{% url 'add_student' %}">
+            <i class="fa-solid fa-plus fa-lg" style="color: #0077B6;"></i>  Add New Student
+        </a>
+        <a href="{% url 'logout' %}">
+            <i class="fa-solid fa-right-from-bracket" style="color: #0077B6;"></i>  Logout
+        </a>
+    </div>
+</div>
+{% endblock %}

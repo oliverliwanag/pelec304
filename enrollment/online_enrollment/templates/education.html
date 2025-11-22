@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+{% block content%}
+<h1 class='heading'>Education</h1>
+<div class='record-container'>
+    {% for education in education %}
+        <div class='record-card'>
+            <div class='record-heading'>
+                <h2>{{ education.elementary }}</h2>
+                <a href="{% url 'edit_education' education.id %}">
+                    <i class="fa-solid fa-pen-to-square" style="color: #0077B6;"></i>  Edit
+                </a>
+            </div>
+            <p>Highschool: {{ education.highschool }}</p>
+            <p>Tertiary: {{ education.tertiary }}</p>
+            <p>Achievements: {{ education.achievements }}</p>
+            <p>Year Graduated: {{ education.year }}</p>
+        </div>
+    {% empty %}
+        <p class="heading">No records found.</p>
+    {% endfor %}
+    <div class='other-options'>
+        <a href="{% url 'add_student' %}">
+            <i class="fa-solid fa-plus fa-lg" style="color: #0077B6;"></i>  Add New Student
+        </a>
+        <a href="{% url 'logout' %}">
+            <i class="fa-solid fa-right-from-bracket" style="color: #0077B6;"></i>  Logout
+        </a>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,168 @@
+* {
+    font-family: "Poppins", sans-serif;
+    color: #222222;
+    margin: 0
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background-color: #FFFCF8;
+}
+
+header, footer {
+    background-color: #0077B6;
+    padding: 25px;
+    color: white;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    padding-right: 40px;
+}
+
+.page-container {
+    min-height: calc(100vh - 160px);
+}
+
+.heading {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 30px;
+}
+
+.record-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    margin-top: 10px;
+}
+
+.record-card, form {
+    width: 40%;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 
+        0px 3px 10px rgba(0, 0, 0, 0.15),
+        -8px 0 0 0 #0077B6;
+}
+
+.record-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.record-card p {
+    margin: 5px 0;
+}
+
+.record-card {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.record-card:hover {
+    transform: scale(1.01);
+    box-shadow:
+        0px 6px 15px rgba(0, 0, 0, 0.15),
+        -8px 0 0 0 #0077B6;
+}
+
+.record-heading a, .other-options a {
+    color: #0077B6;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.other-options {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 50px;
+}
+
+form {
+    width: 400px;
+    margin: 50px auto;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form input, form select, form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+form button {
+    padding: 10px;
+    background-color: #0077B6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+form button:hover {
+    background-color: #0096c7;
+}
+
+form a {
+    text-align: center;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0077B6;
+}
+
+form a:hover {
+    color: #0096c7;
+}
+
+form h1, .switch {
+    text-align: center;
+}
+
+.form-container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form p {
+    font-weight: 600;
+}
+
+form input {
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    background-color: rgba(0, 0, 0, 0.05); 
+    color: #10182F;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+footer p, header h3 {
+    color: white;
+}
